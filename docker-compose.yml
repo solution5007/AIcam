@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  bot:
+    build: .
+    container_name: AIcam
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      # Монтируем папки, чтобы веса модели и фотки сохранялись на сервере, 
+      # а не удалялись при перезапуске контейнера
+      - ./models:/app/models
+      - ./data:/app/data

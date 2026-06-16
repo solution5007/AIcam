@@ -1,0 +1,32 @@
+.env
+
+# === Локальные данные и папки Docker ===
+# Временные фотографии, которые пользователи присылают боту
+data/
+# Тяжелые веса моделей YOLO (.pt), которые весят десятки мегабайт
+models/
+
+# === Логи и временные файлы системы ===
+*.log
+nohup.out
+.DS_Store
+Thumbs.db
+
+# === Специфика Python (если будешь тестировать без докера локально) ===
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.python-version
+
+# === Виртуальные окружения (на случай локальной отладки) ===
+.venv/
+venv/
+ENV/
+env/
+
+# === Специфика IDE (VS Code / PyCharm / Arch Linux) ===
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
